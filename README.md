@@ -194,17 +194,6 @@ Uygulama **Supabase** kullanmaktadır. Temel tablolar:
 
 ---
 
-## 🗺️ Yol Haritası
-
-- [ ] Harita entegrasyonu (konuma göre işletme gösterimi)
-- [ ] Anlık bildirimler (Push Notifications)
-- [ ] Gelişmiş arama & filtre sistemi
-- [ ] İşletme doğrulama rozeti
-- [ ] Çoklu dil desteği (i18n)
-- [ ] Ödeme entegrasyonu (premium ilan)
-
----
-
 ## 🤝 Katkı
 
 1. Fork'layın
